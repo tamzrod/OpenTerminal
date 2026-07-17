@@ -1,0 +1,10 @@
+# go.sum
+#
+# This file is intentionally minimal as OpenTerminal has no external dependencies.
+# All packages are from the Go standard library.
+#
+# Dependencies will be recorded here when:
+# 1. Go is available in the build environment
+# 2. Run: go mod tidy
+#
+# Generated: 2026-07-17

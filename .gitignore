@@ -1,3 +1,6 @@
 openterminal
 *.exe
 *.log
+
+# KDSE workspace
+.kdse/
