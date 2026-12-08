@@ -2,15 +2,16 @@
 Version: 2
 Repository: tamzrod/OpenTerminal
 Branch: operation-bootstrap
-Package: BOOTSTRAP-V0
-Authority / scope: Human request 2026-12-08 to arm autonomous development following approved roadmap. V0 only: local baseline inspection, bounded build/test/vet/coverage and resource measurement with installed tools, documentation and design decisions; no product implementation until subsequent package authority. Workflow evidence and V0 documentation edits permitted. No dependency installation, privileges, external/production access, destructive operations, commits/push by executing agent, PRs, merges or releases without separate authority. Arming publication limited to requested working-branch preparation.
-CURRENT: NONE — V0 queue exhausted. No microtask promoted. Do not elaborate further V0 objectives or begin V1 implementation without explicit human authority.
-Queued objectives: NONE. Independent baseline review of the V0 evidence is required before this package is truly ready; that review is a separate role and is not authorized here.
-Status: WORK_PACKAGE_READY
-Checkpoint ID: 9
+Package: BOOTSTRAP-V0-CORRECTION
+Authority / scope: Human request 2026-12-08 "make correction cwal" following V0 pre-PR audit. Bounded documentation, governance and evidence corrections; local baseline remeasurement with installed tools only; no product source/test implementation or dependency installation. Prior BOOTSTRAP-V0 package retained at checkpoint 9, developer-ready but independent verification pending. No V1 activation. Standing autonomous commit/push amendment deferred by owner; no additional automatic publication authority granted. No force push, main changes, PR, merge, release, deployment, privileged or destructive operation.
+CURRENT: V0-C01 (workflow/v2/tasks/V0-C01.md), role Developer
+Queued objectives: V0-C02 correct capability and contract documentation; V0-C03 reconcile baseline statistics and measurement evidence; V0-C04 reconcile archive discovery, reuse classifications and hygiene findings; independent verifier review (separate role boundary, no developer self-certification).
+Status: TASK_IN_PROGRESS
+Checkpoint ID: 10
 Failed task attempt count: 0
-Per-task failed attempt counts / attempt IDs: V0-01: 0 (V0-01-A1 accepted); V0-02: 0 (V0-02-A1 accepted); V0-03: 0 (V0-03-A1 accepted); V0-04: 0 (V0-04-A1 accepted); V0-05: 0 (V0-05-A1 accepted); V0-06: 0 (V0-06-A1 accepted); V0-07: 0 (V0-07-A1 accepted); V0-08: 0 (V0-08-A1 accepted)
+Per-task failed attempt counts / attempt IDs: V0-C01: 0; no attempt started
 Split lineage / dispositions: NONE
 Failure threshold (per task, owner configurable): 3
 Threshold authorization / change reference: DEFAULT
 Maximum split depth: 3
+Prior package record: workflow/v2/archive/BOOTSTRAP-V0-state.md and BOOTSTRAP-V0-handoff.md; original attempts/evidence retained.
